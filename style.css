@@ -1,0 +1,159 @@
+@import "./reset.css";
+
+@font-face {
+  font-family: "OTEnjoystoriesBA";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/OTEnjoystoriesBA.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GmarketSansBold";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GmarketSansMedium";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Noto Sans KR";
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.woff2")
+      format("woff2"),
+    url("https://fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.woff")
+      format("woff"),
+    url("https://fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.otf")
+      format("opentype");
+}
+
+
+.sr-only {
+  display: none;
+}
+
+body {
+  background-color: #5b2386;
+  color: #ffffff;
+}
+
+
+.header,
+.footer,
+.content {
+  text-align: center;
+}
+
+
+.site-header__quote {
+  font-family: "OTEnjoystoriesBA", sans-serif;
+  color: #f5df4d;
+  font-size: 36px;
+  margin: 20px 0 120px;
+}
+
+
+.intro {
+  margin-bottom: 120px;
+}
+
+
+.intro__text {
+  font-size: 18px;
+}
+
+
+.intro__highlight {
+  font-family: "GmarketSansBold", sans-serif;
+  font-size: 24px;
+}
+
+
+.calculator__field {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+
+.calculator__field input {
+  width: 220px;
+  height: 56px;
+  margin: 0 20px;
+
+  text-align: center;
+  font-size: 24px;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn {
+  background-color: #f5df4d;
+  color: #5b2386;
+  box-shadow: 0 8px 0 #5b2386;
+
+  display: block;
+  margin: 120px auto;
+  padding: 10px 25px;
+  
+  font-family: "GmarketSansBold", sans-serif;
+  font-size: 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.btn--outline {
+  background-color: #ffffff;
+}
+
+.result__actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.result__actions .btn {
+  margin: 0;
+  margin-bottom: 120px;
+}
+
+.result__highlight {
+  font-family: "GmarketSansBold", sans-serif;
+  font-size: 72px;
+}
+
+
+.result__number {
+  font-family: "GmarketSansBold", sans-serif;
+  font-size: 72px;
+}
+
+.result__text {
+  font-family: "GmarketSansMedium", sans-serif;
+  font-size: 24px;
+  margin-bottom: 120px;
+}
+
+
+.site-footer__text {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 12px;
+  margin-bottom: 120px;
+}
+
+
+.site-footer__logo {
+  width: 168px;
+  height: 36px;
+  margin-bottom: 20px;
+}

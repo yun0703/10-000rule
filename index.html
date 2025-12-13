@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1만 시간의 법칙</title>
+    <link rel="stylesheet" href="./style.css" />
+
+</head>
+<body>
+    <header class="header">
+        <h1>1만 시간의 법칙 훈련 시간 계산기</h1>
+        <img src="./images/title.png" alt="1만 시간의 법칙" />
+    <p class="site-header__quote">"연습은 어제의 당신보다 당신을 더 낫게 만든다."</p>
+    </header>
+
+
+<main class="content">
+
+<section class="intro">
+    <p class="intro__text">
+        <strong class="intro__highlight">1만 시간의 법칙</strong>은<br />
+    어떤 분야의 전문가가 되기 위해서는<br />
+    최소한 1만 시간의 훈련이 필요하다는 법칙이다.
+    </p>
+</section>
+
+<section class="calculator">
+    <form class="calculator__form">
+        <fieldset class="calculator__field">
+            <legend class="sr-only">목표 분야 입력</legend>
+            나는
+            <label for="goal" class="sr-only">전문가가 되고 싶은 분야</label>
+        <input type="text" id="goal" placeholder="예&#41; 프로그래밍" />
+전문가가 될 것이다.
+</fieldset>
+
+
+<fieldset class="calculator__field">
+    <legend class="sr-only">하루 훈련 시간 입력</legend>
+    그래서 앞으로 매일 하루에
+    <label for="time" class="sr-only">하루 훈련 시간</label>
+    <input type="number" id="time" placeholder="예&#41; 5시간" />
+시간씩 훈련할 것이다.
+</fieldset>
+
+
+<button type="button" class="btn btn--primary">나는 며칠 동안 훈련을 해야 1만 시간이 될까?</button>
+
+</section>
+
+<section class="result" aria-live="polite">
+    <p class="result__text">
+        당신은 <strong class="result__highlight">프로그래밍</strong> 전문가가 되기 위해서<br />
+        대략 <strong class="result__number">5110일</strong> 이상 훈련하셔야 합니다! :&#41;
+    </p>
+
+<div class="result__actions">
+    <button class="btn btn--secondary">훈련하러 가기 GO! GO!</button>
+    <button class="btn btn--outline">공유하기</button>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<img src="./images/logo-m.png" alt="위니브" class="site-footer__logo" />
+    <p class="site-footer__text">
+    본 서비스 내 이미지 및 콘텐츠의 저작권은 주식회사 위니브에 있습니다.<br />
+    무단 수정 및 재배포, 무단 도용 시 법적인 문제가 발생할 수 있습니다.
+    </p>
+</footer>
+
+
+</body>
+</html>
